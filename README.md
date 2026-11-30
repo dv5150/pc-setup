@@ -115,17 +115,17 @@
 
 ## Overwatch
 
-- Set all graphics settings to lowest quality (off, where possible) - Render Scale -> Custom -> 50%
+- Set all graphics settings to lowest quality (off, where possible) - Render Scale -> Custom -> 75%
 
-- Set Reduce Buffering to OFF
+- Set Reduce Buffering to ON
 
 - Use Exclusive Fullscreen mode
 
-- Max frame rate: find the highest value that's rock stable
+- Max frame rate: 300
 
 - V-Sync: OFF
 
-- NVidia Reflex: Enabled
+- NVidia Reflex: Enabled + Boost
 
 - Use `ProcessLasso` to set high CPU priority on Overwatch.exe
 

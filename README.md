@@ -8,7 +8,7 @@
 
 - Durgod Taurus K310 (Cherry MX2A Silent Red)
 
-- Zowie FK2-C @ 800 DPI, 1000 Hz
+- Zowie FK2-C @ 1600 DPI, 1000 Hz (28.86 cm / 360)
 
 - AKG K712 Pro
 

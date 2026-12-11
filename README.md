@@ -129,6 +129,8 @@
 
 - Use `ProcessLasso` to set high CPU priority on Overwatch.exe
 
+- Use `ProcessLasso` to remove Overwatch.exe from CPU core #0
+
 ## Fix DPC latency:
 
 - `powercfg /powerthrottling disable /path "C:\Program Files\REAPER (x64)\reaper.exe"`

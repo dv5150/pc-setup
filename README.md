@@ -45,11 +45,7 @@
 
 - Disable NVidia Audio Driver in device manager
 
-- Install `ThrottleStop`
-
-- Install `MSI Afterburner` + `RivaTuner Statistics Server`
-
-- Install `Revo Uninstaller`
+- Install `ThrottleStop`, `MSI Afterburner`, `RivaTuner Statistics Server`, `ProcessLasso` and `Revo Uninstaller`
 
 - Disable HPET
 

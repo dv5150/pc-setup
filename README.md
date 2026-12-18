@@ -111,13 +111,13 @@
 
 ## Overwatch
 
-- Set all graphics settings to lowest quality (off, where possible) - Render Scale -> Custom -> 75%
+- Set all graphics settings to lowest quality (off, where possible) - Render Scale -> Custom -> 85%
 
 - Set Reduce Buffering to ON
 
 - Use Exclusive Fullscreen mode
 
-- Max frame rate: 300
+- Max frame rate: 240
 
 - V-Sync: OFF
 
